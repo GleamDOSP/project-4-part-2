@@ -1,0 +1,1 @@
+-record(token_expired, {expired_at :: gleam@time@timestamp:timestamp()}).

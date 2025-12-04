@@ -1,0 +1,22 @@
+{application, reddit_engine, [
+    {vsn, "1.0.0"},
+    {applications, [argv,
+                    dot_env,
+                    gleam_crypto,
+                    gleam_erlang,
+                    gleam_http,
+                    gleam_httpc,
+                    gleam_json,
+                    gleam_otp,
+                    gleam_stdlib,
+                    gleam_time,
+                    gleeunit,
+                    mist,
+                    rsa_keys,
+                    wisp,
+                    ywt_core,
+                    ywt_erlang]},
+    {description, ""},
+    {modules, []},
+    {registered, []}
+]}.

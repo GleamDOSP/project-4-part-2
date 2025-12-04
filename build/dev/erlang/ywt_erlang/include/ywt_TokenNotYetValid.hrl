@@ -1,0 +1,1 @@
+-record(token_not_yet_valid, {not_before :: gleam@time@timestamp:timestamp()}).

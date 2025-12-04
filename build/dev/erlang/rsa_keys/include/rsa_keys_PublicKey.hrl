@@ -1,0 +1,1 @@
+-record(public_key, {der :: bitstring(), pem :: binary()}).

@@ -1,0 +1,1 @@
+-record(invalid_custom_claim, {claim_name :: binary()}).

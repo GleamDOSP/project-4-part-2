@@ -1,0 +1,1 @@
+-record(log_post, {topic :: binary(), post_uuid :: binary()}).

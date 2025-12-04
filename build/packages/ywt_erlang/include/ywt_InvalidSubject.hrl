@@ -1,0 +1,1 @@
+-record(invalid_subject, {expected :: list(binary()), actual :: binary()}).
